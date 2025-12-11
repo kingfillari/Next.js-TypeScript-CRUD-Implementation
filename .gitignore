@@ -1,0 +1,13 @@
+# Node.js
+node_modules/
+dist/
+.env
+*.log
+
+# Next.js
+.next/
+out/
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
